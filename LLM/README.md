@@ -2,6 +2,7 @@
 
 | Date | Link | Number of Papers |
 |:----:|:----:|:----------------:|
+| 3-Dec-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/3-Dec-2026/topic/LLM_related_papers.md) | 0 |
 | 2-Dec-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/2-Dec-2026/topic/LLM_related_papers.md) | 0 |
 | 1-Dec-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/1-Dec-2026/topic/LLM_related_papers.md) | 0 |
 | 30-Nov-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/30-Nov-2026/topic/LLM_related_papers.md) | 0 |
