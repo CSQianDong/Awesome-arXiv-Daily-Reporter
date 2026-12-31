@@ -2,6 +2,7 @@
 
 | Date | Link | Number of Papers |
 |:----:|:----:|:----------------:|
+| 31-Dec-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/31-Dec-2026/topic/RAG_related_papers.md) | 0 |
 | 30-Dec-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/30-Dec-2026/topic/RAG_related_papers.md) | 0 |
 | 29-Dec-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/29-Dec-2026/topic/RAG_related_papers.md) | 0 |
 | 25-Dec-2026 | [Link](https://github.com/Deriq-Qian-Dong/Awesome-arXiv-Daily-Reporter/blob/main/25-Dec-2026/topic/RAG_related_papers.md) | 0 |
